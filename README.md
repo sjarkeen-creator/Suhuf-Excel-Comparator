@@ -1,5 +1,7 @@
 # Suhuf Excel Comparator
 
+**[Open the tool online | تشغيل الأداة مباشرة | Aracı çevrimiçi aç](https://sjarkeen-creator.github.io/Suhuf-Excel-Comparator/)**
+
 A free, experimental browser-based spreadsheet comparison tool by Suhuf Printing & Publishing (Suhuf Matbaa Yayınevi).
 
 ## Getting started
