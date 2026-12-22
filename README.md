@@ -4,7 +4,7 @@ A free, experimental browser-based spreadsheet comparison tool by Suhuf Printing
 
 ## Getting started
 
-Download [index.html.html](index.html.html) and open it in a modern browser. You may rename the downloaded file to index.html. No installation, server or API key is required.
+Download [index.html](index.html) and open it in a modern browser. No installation, server or API key is required.
 
 1. Select the original and revised spreadsheets.
 2. Choose either all-sheet comparison or selected-sheet comparison.
@@ -26,7 +26,7 @@ Download [index.html.html](index.html.html) and open it in a modern browser. You
 
 This is a data comparison tool, not a complete workbook audit. Formatting, macros and other workbook metadata are outside its scope. All-sheet mode compares formula expressions rather than recalculating them. Review results when matching keys are duplicated or missing. Large files may be constrained by browser memory.
 
-The bundled SheetJS CE 0.18.5 dependency requires a security review and upstream redistribution-notice verification. Until that review is complete, use only trusted spreadsheets. This experimental release is not certified for production use.
+The bundled SheetJS CE dependency has been updated to 0.20.3. Upstream redistribution-notice verification remains pending. Use only trusted spreadsheets; this update is not a comprehensive security audit. This experimental release is not certified for production use.
 
 ## Contributing
 
@@ -34,6 +34,6 @@ Bug reports, synthetic test cases, translations and pull requests are welcome. N
 
 ## License
 
-Application code: [MIT](LICENSE). SUHUF logos are excluded from the software license. Bundled SheetJS CE 0.18.5 is separately licensed under Apache-2.0; upstream redistribution notices remain pending.
+Application code: [MIT](LICENSE). SUHUF logos are excluded from the software license. Bundled SheetJS CE 0.20.3 is separately licensed under Apache-2.0; upstream redistribution notices remain pending.
 
 Copyright © 2026 Suhuf Matbaa Yayınevi.
