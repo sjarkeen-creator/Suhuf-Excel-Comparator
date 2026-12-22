@@ -47,3 +47,7 @@ Copyright © 2026 Suhuf Matbaa Yayınevi.
 ## Türkçe
 
 Excel dosyalarını karşılaştıran, farkları gösteren ve rapor oluşturan ücretsiz, tarayıcıda yerel çalışan araç.
+
+## Screenshot
+
+![Suhuf-Excel-Comparator interface](ChatGPT%20Image%20Dec%2022%2C%202026%2C%2008_07_44%20PM.png)
