@@ -37,3 +37,11 @@ Bug reports, synthetic test cases, translations and pull requests are welcome. N
 Application code: [MIT](LICENSE). SUHUF logos are excluded from the software license. Bundled SheetJS CE 0.20.3 is separately licensed under Apache-2.0; upstream redistribution notices remain pending.
 
 Copyright © 2026 Suhuf Matbaa Yayınevi.
+
+## العربية
+
+أداة مجانية لمقارنة ملفات إكسل واكتشاف الاختلافات وتصدير تقرير، تعمل محلياً في المتصفح.
+
+## Türkçe
+
+Excel dosyalarını karşılaştıran, farkları gösteren ve rapor oluşturan ücretsiz, tarayıcıda yerel çalışan araç.
